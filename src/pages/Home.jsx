@@ -19,14 +19,17 @@ function Home() {
           <CardComponent 
             title="CapCut Pro (Free Mod)"
             text="Unlocked premium effects, no watermark, all features enabled."
+            to="/apps/capcut"
           />
           <CardComponent 
             title="Adobe After Effects Pro"
             text="Professional motion graphics and VFX tools unlocked."
+            to="/apps/after-effects"
           />
           <CardComponent 
             title="Adobe Lightroom Pro"
             text="Premium photo editing with all presets unlocked."
+            to="/apps/lightroom"
           />
         </div>
       </div>

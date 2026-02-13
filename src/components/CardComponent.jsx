@@ -1,4 +1,6 @@
-function CardComponent({ title, text }) {
+import { Link } from "react-router-dom";
+
+function CardComponent({ title, text, to = '#' }) {
   return (
     <div className="col-md-4 mb-4">
       <div 
@@ -11,9 +13,11 @@ function CardComponent({ title, text }) {
       >
         <h4 className="mb-3">{title}</h4>
         <p className="mb-4">{text}</p>
-        <button className="btn btn-outline-warning w-100">
-          Click to Open
-        </button>
+        <Link to={to} className="w-100 d-block">
+          <button className="btn btn-outline-warning w-100">
+            Open
+          </button>
+        </Link>
       </div>
     </div>
   )
